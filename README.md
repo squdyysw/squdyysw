@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Andrew!
 
-<!--
-**squdyysw/squdyysw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a junior Python developer focused on building simple, functional web applications.
 
-Here are some ideas to get you started:
+### 🧰 Tech Stack
+- Languages: Python  
+- Frameworks: FastAPI  
+- Databases: SQLite, PostgreSQL  
+- Tools: Git, HTML, CSS, Docker (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+#### 🧾 Expense Tracker
+> Web app for tracking expenses with full CRUD functionality.  
+> Tech: FastAPI, SQLite, HTML, JS  
+🔗 [View repository](https://github.com/squdyysw/EXPENSES-TRACKER)
+
+#### 🤖 Telegram Bot
+> Telegram bot for automating daily tasks and collecting data.  
+> Tech: Python, python-telegram-bot, SQLite  
+🔗 [View repository](https://github.com/squdyysw/Notes-Bot)
+
+### 📫 Contacts
+- Telegram: [@squdyysw](https://t.me/squdyysw)  
+- Email: ahara04@mail.ru  
+
+---
+*"Keep building, keep learning."*
